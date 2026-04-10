@@ -1,0 +1,59 @@
+/* NAVBAR */
+.navbar-custom {
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+}
+
+.logo span {
+  display: inline-block; /* 🔥 TRÈS IMPORTANT */
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.logo span:hover {
+  color: #00cfff;
+  transform: scale(1.3);
+}
+
+
+
+/* MENU CENTER */
+.nav-links a {
+  margin: 0 15px;
+  color: white !important;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00cfff !important;
+}
+
+/* BUTTON */
+.theme-btn {
+  background: transparent !important;
+  border: none !important;
+  color: white !important;
+  font-size: 20px;
+}
+
+/* DARK MODE */
+/* RESET */
+body {
+  margin: 0;
+  padding: 0;
+  transition: 0.4s;
+}
+
+/* LIGHT MODE */
+body.light {
+  background-color: white;
+  color: black;
+}
+
+/* DARK MODE */
+body.dark {
+  background-color: #0f172a;
+  color: white;
+}

@@ -1,0 +1,147 @@
+/* SECTION */
+.contact-section {
+  padding: 100px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s;
+  z-index: 100px!important;
+}
+
+/* TITLE */
+.contact-title {
+  font-size: 40px;
+}
+
+.contact-title span {
+  color: #ef4444;
+}
+
+.contact-subtitle {
+  margin-bottom: 60px;
+}
+
+/* CONTAINER */
+.contact-container {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* LEFT */
+.contact-left {
+  flex: 1;
+  min-width: 300px;
+  text-align: left;
+}
+
+.contact-left h3 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.info p {
+  margin: 10px 0;
+}
+
+/* RIGHT */
+.contact-right {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-right form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-right input,
+.contact-right textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+/* BUTTON */
+.contact-right button {
+  background: #ef4444;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-right button:hover {
+  transform: scale(1.05);
+}
+
+/* 🌙 DARK */
+.dark .contact-section {
+  background: #020617;
+  color: white;
+}
+
+.dark input,
+.dark textarea {
+  background: rgba(255,255,255,0.05);
+  color: white;
+}
+
+/* ☀️ LIGHT */
+.light .contact-section {
+  background: #f8fafc;
+  color: black;
+}
+
+.light input,
+.light textarea {
+  background: #e2e8f0;
+}
+
+/* ✨ FLOATING ICONS */
+.floating-icons {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.icon {
+  position: absolute;
+  font-size: 24px;
+  animation: float 6s infinite ease-in-out alternate;
+  opacity: 0.5;
+}
+
+/* POSITIONS */
+.mail {
+  top: 20%;
+  left: 10%;
+}
+
+.send {
+  top: 40%;
+  right: 15%;
+}
+
+.chat {
+  bottom: 20%;
+  left: 30%;
+}
+
+/* ANIMATION */
+@keyframes float {
+  from {
+    transform: translateY(0px);
+    opacity: 0.3;
+  }
+  to {
+    transform: translateY(-20px);
+    opacity: 0.8;
+  }
+}

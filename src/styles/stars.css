@@ -1,0 +1,23 @@
+.stars-container {
+  position: absolute; /* au lieu de fixed */
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.star {
+  position: absolute;
+  color: #38bdf8;
+  animation: twinkle infinite ease-in-out alternate;
+}
+
+@keyframes twinkle {
+  from {
+    opacity: 1;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 0.1;
+    transform: scale(1.1);
+  }
+}
