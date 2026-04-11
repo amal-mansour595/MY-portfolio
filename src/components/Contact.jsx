@@ -26,7 +26,7 @@ function Contact() {
 
           <div className="info">
             <p>📧 Email: mansouramal595@gmail.com</p>
-            <p>📞 Phone: 0021692498366</p>
+            <p>📞 Phone: +216-**-***-***</p>
             <p>📍 Location: Tunisia</p>
           </div>
 

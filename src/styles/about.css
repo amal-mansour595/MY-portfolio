@@ -112,3 +112,29 @@
     text-align: center;
   }
 }
+@media (max-width: 360px) {
+ 
+.about-right h3 {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+ .about-card {
+  max-height: 550px;
+ 
+}
+.about-left img {
+  width: 160px;
+  height: 160px;
+  
+  
+}
+.about-right h3 {
+  font-size: 16px;
+
+}
+.about-right p{
+  font-size: 12px;
+
+}
+}

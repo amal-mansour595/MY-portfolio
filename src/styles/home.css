@@ -83,3 +83,14 @@
   transform: scale(1.1);
   background-color: #0ea5e9;
 }
+@media (max-width: 360px) {
+ .Name {
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+
+
+ 
+}
+}
